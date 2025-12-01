@@ -32,6 +32,18 @@
 
 ---
 
+## 🌐 Live Website
+
+<div align="center">
+
+### 👉 [https://asheneditz.ct.ws](https://asheneditz.ct.ws) 👈
+
+[![Website](https://img.shields.io/badge/🌐_VISIT_WEBSITE-asheneditz.ct.ws-00D9FF?style=for-the-badge&labelColor=black)](https://asheneditz.ct.ws)
+
+</div>
+
+---
+
 ## 🧑‍💻 About Me
 
 <div align="center">
@@ -45,6 +57,7 @@ const ashenEditZ = {
     location: "Sri Lanka 🇱🇰",
     role: "Full Stack Web Developer",
     education: "High School Student",
+    website: "https://asheneditz.ct.ws",
     
     languages: ["JavaScript", "Python", "PHP", "HTML", "CSS"],
     
@@ -56,6 +69,3 @@ const ashenEditZ = {
     
     motto: "Age is just a number, Code is forever! 💻"
 };
-
-##STATS
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=asheneditz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" height="180"/><img src="https://github-readme-streak-stats.herokuapp.com/?user=asheneditz&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF" height="180"/><br><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=asheneditz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" height="180"/></div>
